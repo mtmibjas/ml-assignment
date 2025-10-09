@@ -76,7 +76,7 @@ ml-assignment/
 
 ## 📹 Presentation & Report
 
-- **YouTube Presentation:** [Add your video link here]
+- **YouTube Presentation:** [https://www.youtube.com/watch?v=ivPQ5BlxuW0](https://www.youtube.com/watch?v=ivPQ5BlxuW0)
 - **Full Report (PDF):** [Machine Learning Programming Assignment](./report/Machine_Learning_Programming_Assignment.pdf)
 - **Project Repository:** [https://github.com/mtmibjas/ml-assignment](https://github.com/mtmibjas/ml-assignment)
 
