@@ -1,0 +1,14 @@
+Machine Learning – Programming Assignment
+-----------------------------------------
+
+Project Title:
+Directing Customers to Subscription through App Behavior Analysis
+
+Dataset Source:
+https://www.kaggle.com/datasets/hkhamnakhalid/customers-to-subscription-through-app-behavior?resource=download
+
+GitHub Repository:
+https://github.com/mtmibjas/ml-assignment
+
+YouTube Presentation:
+https://youtu.be/your_presentation_link_here    
